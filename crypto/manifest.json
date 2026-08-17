@@ -1,0 +1,9 @@
+{
+  "name": "crypto",
+  "version": "0.5.0",
+  "description": "Outils de cryptographie et de hachage",
+  "category": "security",
+  "author": "ded_sec",
+  "dependencies": [],
+  "entry": "main.py"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ghostshell",
+  "version": "0.1.0",
+  "description": "Mode fantôme : anonymise et nettoie les traces",
+  "category": "security",
+  "author": "ded_sec",
+  "dependencies": [
+    "crypto"
+  ],
+  "entry": "main.py"
+}

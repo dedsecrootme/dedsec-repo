@@ -1,0 +1,9 @@
+{
+  "name": "osint",
+  "version": "1.0.0",
+  "description": "Suite d'outils OSINT (DNS, IP, WHOIS, scan)",
+  "category": "tools",
+  "author": "ded_sec",
+  "dependencies": [],
+  "entry": "main.py"
+}

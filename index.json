@@ -1,0 +1,47 @@
+{
+  "name": "dedsec-repo",
+  "version": "1.0.0",
+  "maintainer": "ded_sec",
+  "packages": [
+    {
+      "name": "osint",
+      "version": "1.0.0",
+      "description": "Suite d'outils OSINT (DNS, IP, WHOIS, scan)",
+      "category": "tools",
+      "author": "ded_sec",
+      "dependencies": []
+    },
+    {
+      "name": "crypto",
+      "version": "0.5.0",
+      "description": "Outils de cryptographie et de hachage",
+      "category": "security",
+      "author": "ded_sec",
+      "dependencies": []
+    },
+    {
+      "name": "network",
+      "version": "0.9.2",
+      "description": "Analyse réseau et surveillance de ports",
+      "category": "network",
+      "author": "ded_sec",
+      "dependencies": ["crypto"]
+    },
+    {
+      "name": "person",
+      "version": "1.2.0",
+      "description": "Moteur de recherche de personnes (OSINT)",
+      "category": "tools",
+      "author": "ded_sec",
+      "dependencies": ["osint"]
+    },
+    {
+      "name": "ghostshell",
+      "version": "0.1.0",
+      "description": "Mode fantôme : anonymise et nettoie les traces",
+      "category": "security",
+      "author": "ded_sec",
+      "dependencies": ["crypto"]
+    }
+  ]
+}

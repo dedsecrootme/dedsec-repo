@@ -1,0 +1,11 @@
+{
+  "name": "person",
+  "version": "1.2.0",
+  "description": "Moteur de recherche de personnes (OSINT)",
+  "category": "tools",
+  "author": "ded_sec",
+  "dependencies": [
+    "osint"
+  ],
+  "entry": "main.py"
+}
